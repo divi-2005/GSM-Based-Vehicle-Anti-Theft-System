@@ -45,9 +45,14 @@ These are results reported in the project paper.
 [View Project Report](GSM_Project_Report.pdf)
 
 ## Research Paper
-**Title:** GSM Based Vehicle Anti-Theft Device Using Vibration Sensor And Arduino
+## Research Publication
 
-The associated research paper was reported as IEEE-accepted. Publication and sharing details can be added when confirmed.
+**Paper Title:** GSM Based Vehicle Anti-Theft Device Using Vibration Sensor And Arduino
+
+**Publication Platform:** IEEE Xplore
+
+**IEEE Xplore Link:** https://ieeexplore.ieee.org/document/11031878
+
 
 ## Project Status
 Project documentation uploaded. Arduino source code and simulation files are not currently included in this repository.

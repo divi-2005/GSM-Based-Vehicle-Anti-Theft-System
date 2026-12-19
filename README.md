@@ -2,6 +2,9 @@
 
 ## Project Overview
 A smart vehicle security system designed to detect unauthorized physical activity using a vibration sensor and notify the vehicle owner through SMS alerts using a GSM module.
+## System Architecture
+
+![GSM System Architecture](GSM_System_Architecture.png)
 
 ## Problem Statement
 Vehicle theft and unauthorized access are major security concerns. This project aims to provide an alert mechanism that detects suspicious vibrations and immediately informs the vehicle owner.

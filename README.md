@@ -44,7 +44,7 @@ These are results reported in the project paper.
 ## Project Documentation
 [View Project Report](GSM_Project_Report.pdf)
 
-## Research Paper
+
 ## Research Publication
 
 **Paper Title:** GSM Based Vehicle Anti-Theft Device Using Vibration Sensor And Arduino
